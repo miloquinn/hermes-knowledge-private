@@ -1,0 +1,39 @@
+machines:
+  newyork_vps:
+    id: newyork-vps
+    display_name: New York VPS
+    role:
+      - VPS
+      - remote server
+    network:
+      public_ip: 192.3.239.189
+    ssh:
+      host_alias: newyork-vps
+      user: root
+      host: 192.3.239.189
+      identity_file: ~/.ssh/id_ed25519_openclaw_ny
+      auth: ssh_key
+      plaintext_secret_committed: false
+    verified:
+      ssh_hostname: racknerd-fb816e9
+      verified_from_macmini: true
+  sanfrancisco_vps:
+    id: sanfrancisco-vps
+    display_name: San Francisco VPS
+    role:
+      - VPS
+      - remote server
+    network:
+      public_ip: 107.174.42.186
+    ssh:
+      host_aliases:
+        - sanfrancisco-vps
+        - sf-vps
+      user: root
+      host: 107.174.42.186
+      identity_file: ~/.ssh/id_ed25519_openclaw_sf
+      auth: ssh_key
+      plaintext_secret_committed: false
+    verified:
+      ssh_hostname: racknerd-43b7be6
+      verified_from_macmini: true
