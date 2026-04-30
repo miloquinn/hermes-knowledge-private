@@ -1,0 +1,11 @@
+machine:
+  id: macmini
+  display_name: Mac mini
+  role:
+    - shared/server machine candidate
+  network:
+    tailscale_ip: unknown
+    lan_ip: unknown
+    hostname: unknown
+  notes:
+    - Fill after Mac mini is reachable or checked locally.

@@ -1,0 +1,11 @@
+cc_switch:
+  macbook:
+    app: CC Switch.app
+    database: /Users/xiaoyuan/.cc-switch/cc-switch.db
+    local_proxy: http://127.0.0.1:15721
+    manages_providers_for:
+      - claude
+      - codex
+      - gemini
+      - openclaw
+      - opencode

@@ -1,0 +1,19 @@
+machine:
+  id: macbook-sloane-air
+  display_name: Sloane Air
+  hostname: Sloane-Air.local
+  owner_user: xiaoyuan
+  role:
+    - daily driver
+    - Hermes primary machine
+  network:
+    lan_ip: 192.168.2.13
+    tailscale_ip: 100.82.231.43
+    tailscale_interface: utun7
+  os:
+    family: macOS
+    kernel: Darwin 25.4.0 arm64
+  paths:
+    obsidian_vault: /Users/xiaoyuan/Documents/Obsidain/Sloane
+    codex_config: /Users/xiaoyuan/.codex/config.toml
+    hermes_knowledge_repo: /Users/xiaoyuan/HermesKnowledge

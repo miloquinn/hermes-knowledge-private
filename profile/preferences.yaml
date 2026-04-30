@@ -1,0 +1,16 @@
+user:
+  preferred_name: 大王
+  timezone: Asia/Shanghai
+  communication:
+    language: zh-CN
+    style: compact_chat_friendly
+  interests:
+    - humor
+    - technology
+    - design aesthetics
+    - weird internet curiosities
+    - useful tools
+  obsidian:
+    vault_path: /Users/xiaoyuan/Documents/Obsidain/Sloane
+    note: Path intentionally spells "Obsidain".
+    writing_rule: Do not rewrite or edit user's self-written article bodies; only organize with indexes/structure.

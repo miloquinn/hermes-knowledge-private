@@ -1,0 +1,9 @@
+hermes:
+  macbook:
+    primary_model: gpt-5.5
+    provider: custom
+    gateway_process_seen: true
+  sharing_strategy:
+    memory_sync: curated_only
+    shared_knowledge_repo: /Users/xiaoyuan/HermesKnowledge
+    avoid_full_memory_sync: true

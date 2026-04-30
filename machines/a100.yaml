@@ -1,0 +1,14 @@
+machine:
+  id: lab-a100
+  display_name: A100
+  role:
+    - lab GPU server
+  network:
+    tailscale_ip: 100.105.210.47
+  ssh:
+    user: user
+    host: 100.105.210.47
+    alias: A100
+    auth: password
+    credential_location: local Hermes memory / local credential store only
+    plaintext_secret_committed: false

@@ -1,0 +1,12 @@
+# Never commit plaintext secrets
+secrets/*.plain.*
+secrets/*.local.*
+secrets/*.key
+secrets/*.agekey
+.env
+*.pem
+*.p8
+*.p12
+id_rsa*
+id_ed25519*
+.DS_Store
