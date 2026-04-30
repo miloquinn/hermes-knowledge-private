@@ -3,6 +3,28 @@ hermes:
     primary_model: gpt-5.5
     provider: custom
     gateway_process_seen: true
+  macmini:
+    primary_model: gpt-5.5
+    provider: custom
+    base_url: http://localhost:8317/v1
+    gateway_service: macOS LaunchAgent ai.hermes.gateway
+    multimodal:
+      enabled: true
+      vision_model: gpt-5.5
+      vision_protocol: openai-responses
+      hermes_auxiliary_api_mode: codex_responses
+      note: >-
+        GPT-5.5 is multimodal on the local custom endpoint, but image analysis
+        must use the OpenAI Responses protocol. In Hermes config this maps to
+        auxiliary.vision.api_mode=codex_responses, not chat_completions. If
+        chat_completions is used, image requests may return HTTP 200 with
+        choices[0].message.content=null; Responses probes may show output=[]
+        unless routed through the Responses adapter.
+      required_config:
+        auxiliary.vision.provider: custom
+        auxiliary.vision.model: gpt-5.5
+        auxiliary.vision.base_url: http://localhost:8317/v1
+        auxiliary.vision.api_mode: codex_responses
   sharing_strategy:
     memory_sync: curated_only
     shared_knowledge_repo: /Users/xiaoyuan/HermesKnowledge

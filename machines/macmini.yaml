@@ -3,9 +3,22 @@ machine:
   display_name: Mac mini
   role:
     - shared/server machine candidate
+    - Hermes gateway host
   network:
-    tailscale_ip: unknown
-    lan_ip: unknown
-    hostname: unknown
+    tailscale_ip: 100.101.224.49
+    lan_ip: 192.168.2.104
+    hostname: mac-mini
+    username: xiaoyuan
+  hermes:
+    home: /Users/xiaoyuan/.hermes
+    gateway_service: ai.hermes.gateway
+    primary_model: gpt-5.5
+    provider: custom
+    base_url: http://localhost:8317/v1
+    multimodal_note: >-
+      GPT-5.5 image recognition requires OpenAI Responses protocol; configure
+      Hermes auxiliary.vision.api_mode as codex_responses. Do not switch vision
+      to Gemini just because chat_completions returns empty content for GPT-5.5.
   notes:
-    - Fill after Mac mini is reachable or checked locally.
+    - Active messaging platforms were intended to be Weixin, Telegram, and WhatsApp; Discord disabled.
+    - Plaintext secrets must not be written to the shared knowledge repo.
