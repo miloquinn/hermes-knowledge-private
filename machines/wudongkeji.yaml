@@ -1,0 +1,57 @@
+machine:
+  id: wudongkeji-server
+  display_name: wudongkeji server
+  aliases:
+    - wudongkeji
+    - 舞动科技服务器
+    - wudongkeji.cn
+  role:
+    - production web/API server
+    - D1 Matrix / JTop Lite backend
+    - RoboDog backend
+  network:
+    public_ip: 47.110.68.77
+    domain: wudongkeji.cn
+  ssh:
+    user: root
+    host: 47.110.68.77
+    command: ssh root@47.110.68.77
+    auth: ssh_key_or_local_credentials
+    plaintext_secret_committed: false
+  web:
+    homepage: https://wudongkeji.cn
+    admin_page: https://wudongkeji.cn
+    robodog_user_platform: https://wudongkeji.cn/robodog/
+    robodog_admin: https://wudongkeji.cn/robodog/admin
+    ssl: Cloudflare managed
+  services:
+    reverse_proxy: nginx ports 80/443
+    process_manager: Supervisor
+    main_backend:
+      name: jtop-backend
+      framework: FastAPI
+      port: 8000
+      path: /root/device_auth_backend/
+    robodog_backend:
+      name: robodog-backend
+      framework: FastAPI
+      port: 8010
+      path: /root/robodog_backend/
+  local_docs:
+    primary_manual: /Users/xiaoyuan/StudioProjects/wudongkeji/device_auth_backend/宝典.md
+    app_manual: /Users/xiaoyuan/StudioProjects/wudongkeji/app/zhiyuango/宝典.md
+    jtop_lite_manual: /Users/xiaoyuan/StudioProjects/wudongkeji/app/jtop_lite/device_auth_backend/宝典.md
+  verified:
+    last_checked: 2026-05-01T16:13:45+08:00
+    ssh_hostname: iZbp12f6bjqbpiuu61itcyZ
+    uptime_observed: 221 days, 3:24
+    root_disk_observed: 40G total, 30G used, 7.8G free, 80% used
+    memory_observed: 1.6Gi total, 154Mi free, 751Mi available
+    supervisor:
+      jtop-backend: RUNNING
+      robodog-backend: RUNNING
+    https_homepage_status: 200
+  notes:
+    - Do not commit server passwords, private SSH keys, API tokens, admin credentials, or .env contents.
+    - Use `supervisorctl status` to check backend processes.
+    - Use `supervisorctl restart jtop-backend` after deploying main backend changes.
