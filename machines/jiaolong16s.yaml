@@ -1,0 +1,36 @@
+machine:
+  id: windows-jiaolong16s
+  display_name: 蛟龙16S
+  aliases:
+    - 蛟龙
+    - 16S
+    - 蛟龙16S
+    - KNBook
+  hostname: KNBook
+  owner_user: sloan
+  role:
+    - Windows gaming laptop
+  network:
+    tailscale_ip: 100.106.191.32
+  os:
+    family: Windows
+    version_observed: Microsoft Windows 10.0.26200.8328
+  ssh:
+    user: sloan
+    host: 100.106.191.32
+    aliases_from_air:
+      - knbook
+      - gamebook
+      - windows-gamebook
+    aliases_to_air:
+      - air
+      - sloane-air
+    auth: ed25519 key pair configured both directions
+    air_to_jiaolong_key_path: /Users/xiaoyuan/.ssh/id_ed25519_air_knbook
+    jiaolong_to_air_key_path: C:\Users\sloan\.ssh\id_ed25519_knbook_air
+    credential_location: local SSH keychain/files and Hermes local memory only
+    plaintext_secret_committed: false
+  notes:
+    - Do not commit the Windows login password or private SSH keys to this repository.
+    - Air can connect with `ssh knbook`; 蛟龙16S can connect back with `ssh air`.
+    - Windows OpenSSH private key ACLs were tightened so reverse SSH works.
