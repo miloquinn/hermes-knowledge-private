@@ -1,0 +1,18 @@
+machine:
+  id: jtop
+  display_name: "jtop (新 Mac mini)"
+  role:
+    - development machine
+    - Open WebUI host (planned)
+  network:
+    tailscale_ip: 100.94.103.84
+    hostname: jtop.local
+    username: origo
+  system:
+    os: macOS ARM64 (T8132)
+    python: 3.9.6 (system, no brew/uv installed)
+  notes:
+    - Clean environment, no brew/uv/hermes/python3.11 installed yet.
+    - Tailscale connected, SSH accessible from air/mini.
+    - Password: 123456
+    - Plaintext secrets must not be written to the shared knowledge repo.
