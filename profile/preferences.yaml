@@ -11,6 +11,6 @@ user:
     - weird internet curiosities
     - useful tools
   obsidian:
-    vault_path: /Users/xiaoyuan/Documents/Obsidain/Sloane
-    note: Path intentionally spells "Obsidain".
+    vault_path: /Users/origo/HermesKnowledge
+    note: Shared Obsidian vault synced via SyncThing across multiple Macs.
     writing_rule: Do not rewrite or edit user's self-written article bodies; only organize with indexes/structure.

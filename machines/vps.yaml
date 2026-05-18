@@ -37,3 +37,23 @@ machines:
     verified:
       ssh_hostname: racknerd-43b7be6
       verified_from_macmini: true
+
+  a100:
+    id: a100
+    display_name: A100 共享机器
+    role:
+      - GPU服务器
+      - 共享机器
+    network:
+      lan_ip: 192.168.2.244
+      tailscale_ip: 100.105.210.47
+    ssh:
+      host_alias: a100
+      user: user
+      host: 192.168.2.244
+      password: wdkja100
+      auth: password
+      plaintext_secret_committed: false
+    notes:
+      tailscaled_env_proxy: "systemd强制代理导致连不上，已通过override.conf清除"
+      user_work_dir: /home/user/xwt

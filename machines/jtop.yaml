@@ -3,16 +3,20 @@ machine:
   display_name: "jtop (新 Mac mini)"
   role:
     - development machine
-    - Open WebUI host (planned)
+    - Hermes Agent primary host (current session running here)
   network:
     tailscale_ip: 100.94.103.84
     hostname: jtop.local
+    lan_ip: 192.168.2.x
     username: origo
   system:
     os: macOS ARM64 (T8132)
-    python: 3.9.6 (system, no brew/uv installed)
+    python: 3.9.6 (system)
+  hermes:
+    home: /Users/origo/.hermes
+    profile: pup2
   notes:
-    - Clean environment, no brew/uv/hermes/python3.11 installed yet.
+    - Hermes Agent 已安装运行，primary model: MiniMax-M2.7 / minimax-cn
     - Tailscale connected, SSH accessible from air/mini.
-    - Password: 123456
+    - kral password: 123456 (sudo权限)
     - Plaintext secrets must not be written to the shared knowledge repo.
