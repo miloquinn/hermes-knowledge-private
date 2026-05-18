@@ -15,3 +15,4 @@
 - **jtop.yaml / preferences.yaml / hermes-model-config.md**：refresh 更新
 - **首次同步策略确认**：Syncthing 多端同步，Git 版本控制，不使用 auto-commit cron
 - **Air 检查**：确认无 auto-commit cron；删除可疑的 `server-status-watch` job（prompt 触发 ssh_backdoor 威胁模式 + delivery 失败）
+- **新增 `docs/work-index.md`**：从 `~/work/工作区目录索引.md` 同步工作区索引（Origo Reader、VPS-Server、agriculture 等项目目录结构）
