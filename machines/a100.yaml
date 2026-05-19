@@ -6,10 +6,10 @@ machine:
     - 共享机器
   network:
     lan_ip: 192.168.2.244
-    tailscale_ip: 100.105.210.47
+    tailscale_ip: 100.101.224.49
   ssh:
     user: user
-    host: 100.105.210.47
+    host: 100.101.224.49
     alias: A100
     auth: password
     plaintext_secret_committed: false
@@ -18,4 +18,4 @@ machine:
     - tailscaled_env_proxy: systemd强制代理导致连不上，已通过override.conf清除
     - user_work_dir: /home/user/xwt
   verified:
-    last_checked: 2026-05-18
+    last_checked: 2026-05-19
